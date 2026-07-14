@@ -21,7 +21,7 @@ A professional waveform visualization tool for Electrical Engineering students a
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/wavestudio.git
+   git clone https://github.com/kbkherathlknknb-cmyk/wavestudio.git
    cd wavestudio
    ```
 
